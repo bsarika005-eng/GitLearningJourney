@@ -34,3 +34,8 @@ This repository documents my learning progress through hands-on Git and GitHub e
 ## Goal
 
 To develop strong practical knowledge of Git and GitHub for software development and collaboration.
+
+## Branching Practice
+
+I created my first feature branch using Git.
+I learned how to switch between branches.
