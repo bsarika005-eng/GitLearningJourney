@@ -39,3 +39,8 @@ To develop strong practical knowledge of Git and GitHub for software development
 
 I created my first feature branch using Git.
 I learned how to switch between branches.
+
+## Pull Request Practice
+
+- Created a branch for practising pull requests.
+- Learning how developers collaborate using GitHub.
